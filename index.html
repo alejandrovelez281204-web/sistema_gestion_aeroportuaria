@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión Aeroportuaria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Encabezado Semántico -->
+    <header class="navbar">
+        <div class="logo">🛩️ AeroPereira</div>
+        <nav>
+            <button onclick="navigate('vuelos')">Buscar Vuelos</button>
+            <button onclick="navigate('checkin')">Check-in</button>
+            <button onclick="navigate('equipaje')">Equipaje</button>
+        </nav>
+    </header>
+
+    <!-- Contenedor Dinámico para Routing -->
+    <main id="app" class="container">
+        <!-- El contenido cambia dinámicamente mediante JS -->
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sistema de Gestión Aeroportuaria - Entrega Final</p>
+    </footer>
+
+    <!-- Vinculación del Script Principal -->
+    <script src="app.js"></script>
+</body>
+</html>
